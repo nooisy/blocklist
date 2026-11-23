@@ -20,7 +20,7 @@ www.reddit.com###reddit-logo
 ||www.reddit.com/r/all/*$document
 
 ! BEGIN REDLIB
-! Updated: 2026-11-16
+! Updated: 2026-11-23
 ||reddit.jeremyh.xyz^$document
 ||redlib.catsarch.com^$document
 ||redlib.cow.rip^$document
