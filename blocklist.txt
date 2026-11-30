@@ -20,18 +20,18 @@ www.reddit.com###reddit-logo
 ||www.reddit.com/r/all/*$document
 
 ! BEGIN REDLIB
-! Updated: 2026-11-23
-||reddit.jeremyh.xyz^$document
+! Updated: 2026-11-30
+|https://safereddit.com/|$document
+|https://safereddit.com|$document
 ||redlib.catsarch.com^$document
 ||redlib.cow.rip^$document
-||redlib.freedit.eu^$document
 ||redlib.hbubli.cc^$document
 ||redlib.nadeko.net^$document
-||redlib.privadency.com^$document
-||redlib.r4fo.com^$document
+||redlib.privacy.deals^$document
+||redlib.reallyaweso.me^$document
 ||redlib.thepixora.com^$document
 ||redlib.utilibre.org^$document
 ||redlib.zanity.net^$document
-##a#redlib
-##details#feeds
+safereddit.com##a#redlib
+safereddit.com##details#feeds
 ! END REDLIB
