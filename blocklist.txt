@@ -20,17 +20,16 @@ www.reddit.com###reddit-logo
 ||www.reddit.com/r/all/*$document
 
 ! BEGIN REDLIB
-! Updated: 2026-12-07
+! Updated: 2026-12-15
 |https://safereddit.com/|$document
 |https://safereddit.com|$document
 ||reddit.jeremyh.xyz^$document
 ||redlib.catsarch.com^$document
-||redlib.cow.rip^$document
 ||redlib.hbubli.cc^$document
 ||redlib.nadeko.net^$document
+||redlib.privadency.com^$document
 ||redlib.r4fo.com^$document
 ||redlib.reallyaweso.me^$document
-||redlib.thepixora.com^$document
 ||redlib.utilibre.org^$document
 safereddit.com##a#redlib
 safereddit.com##details#feeds
